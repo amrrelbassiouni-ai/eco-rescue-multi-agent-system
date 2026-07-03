@@ -1,0 +1,72 @@
+# Eco Rescue Agent System Configuration
+
+api:
+  provider: "google"
+  model: "gemini-2.0-flash"
+  api_key: "YOUR_GOOGLE_API_KEY_HERE"
+
+paths:
+  outputs_folder: "outputs/"
+
+chat_format:
+  environment:
+    icon: "🌍"
+    title: "Eco Environment"
+    color: "cyan"
+    style: "bold cyan"
+
+  scout:
+    icon: "🛰️"
+    title: "Scout Agent"
+    color: "blue"
+    style: "blue"
+
+  cleaner_A:
+    icon: "🧹"
+    title: "Cleaner Agent A — Manhattan"
+    color: "green"
+    style: "green"
+
+  cleaner_B:
+    icon: "🧹"
+    title: "Cleaner Agent B — Euclidean"
+    color: "green"
+    style: "green"
+
+  coordinator:
+    icon: "🤖"
+    title: "Coordinator Agent"
+    color: "magenta"
+    style: "magenta"
+
+  winner_room:
+    icon: "🏁"
+    title: "Winner Room Cleanup"
+    color: "cyan"
+    style: "cyan"
+
+  workflow_complete:
+    title: "Mission Complete"
+    color: "green"
+    style: "bold green"
+
+workflow:
+  routes:
+    accepted: "Done"
+    retry_A: "Retry-A"
+    retry_B: "Retry-B"
+    retry_both: "Retry-Both"
+
+  task:
+    description: >
+      Coordinate multiple eco-agents to explore a polluted environment,
+      detect pollution sources, and compare two cleanup heuristics.
+
+scenarios:
+  pollution_cleanup:
+    title: "Eco-Rescue Mission"
+    color: "blue"
+    task: >
+      The agents must scan a 10×10 area, identify pollution hotspots,
+      generate two competing cleanup plans (Manhattan vs Euclidean),
+      compare them, and then let the winning cleaner clean an extra 5×5 room.
