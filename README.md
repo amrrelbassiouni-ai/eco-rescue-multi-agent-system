@@ -91,7 +91,7 @@ eco-rescue-multi-agent-system/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/eco-rescue-multi-agent-system.git
+git clone https://github.com/amrrelbassiouni-ai/eco-rescue-multi-agent-system.git
 cd eco-rescue-multi-agent-system
 ```
 
@@ -101,21 +101,28 @@ Install the required packages:
 pip install -r requirements.txt
 ```
 
-Configure your Google Gemini API key in:
+### Google Gemini API Configuration
+
+This project uses the **Google Gemini API**.
+
+1. Generate a free API key from Google AI Studio:
+   https://aistudio.google.com/app/apikey
+
+2. Open:
 
 ```text
 config/eco_config.yaml
 ```
 
-Replace:
+3. Replace:
 
 ```yaml
 api_key: "YOUR_GOOGLE_API_KEY_HERE"
 ```
 
-with your own API key.
+with your own Google Gemini API key.
 
-Run the project:
+### Run the Project
 
 ```bash
 python3 src/eco_agents.py
